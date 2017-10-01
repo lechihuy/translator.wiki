@@ -1,5 +1,5 @@
 # Uses
-This plugin was used translate content in your website.
+This plugin was used translate content in your website. It was built by PHP.
 
 # Using
 Firstly, you create a new JSON file in `lang` folder: `locale.json` (Example: `en.json`)
